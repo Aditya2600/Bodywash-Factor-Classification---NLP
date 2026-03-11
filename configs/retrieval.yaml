@@ -1,0 +1,55 @@
+{
+  "preprocess": {
+    "remove_stopwords": false,
+    "alias_min_token_freq": 8,
+    "alias_max_per_token": 4,
+    "query_alias_expansion_per_token": 3
+  },
+  "lexical": {
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "top_k_lexical": 60
+  },
+  "dense": {
+    "top_k_dense": 60,
+    "max_features": 60000,
+    "min_df": 2,
+    "ngram_range": [1, 2],
+    "svd_components": 256,
+    "random_state": 42
+  },
+  "fuse": {
+    "rrf_k": 60,
+    "top_k_fused": 80,
+    "source_weights": {
+      "lexical": 1.0,
+      "dense": 1.0
+    }
+  },
+  "rerank": {
+    "rerank_k": 40,
+    "word_max_features": 50000,
+    "char_max_features": 50000,
+    "w_base": 0.25,
+    "w_word": 0.35,
+    "w_char": 0.30,
+    "w_jaccard": 0.10
+  },
+  "classification": {
+    "mode": "multi",
+    "min_confidence": 0.20,
+    "margin_threshold": 0.06,
+    "max_labels": 3,
+    "evidence_per_label": 2,
+    "source_weights": {
+      "train_example": 1.0,
+      "factor_description": 0.85,
+      "alias_profile": 0.7
+    }
+  },
+  "evaluation": {
+    "val_size": 0.2,
+    "random_state": 42,
+    "retrieval_eval_k": 20
+  }
+}

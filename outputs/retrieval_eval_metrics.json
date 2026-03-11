@@ -1,0 +1,38 @@
+[
+  {
+    "mode": "lexical_only",
+    "n_samples": 700,
+    "retrieval_recall_at_k": 0.9381648113790969,
+    "retrieval_mrr": 0.6824436249410807,
+    "exact_match": 0.2342857142857143,
+    "micro_f1": 0.5472719700124948,
+    "macro_f1": 0.2694455778737464
+  },
+  {
+    "mode": "dense_only",
+    "n_samples": 700,
+    "retrieval_recall_at_k": 0.8958308596165739,
+    "retrieval_mrr": 0.7685650418675625,
+    "exact_match": 0.2357142857142857,
+    "micro_f1": 0.5188356164383562,
+    "macro_f1": 0.20640149030330945
+  },
+  {
+    "mode": "hybrid_fused",
+    "n_samples": 700,
+    "retrieval_recall_at_k": 0.9192118119975263,
+    "retrieval_mrr": 0.7449660181088744,
+    "exact_match": 0.25,
+    "micro_f1": 0.5332771693344566,
+    "macro_f1": 0.2245843390987038
+  },
+  {
+    "mode": "hybrid_rerank",
+    "n_samples": 700,
+    "retrieval_recall_at_k": 0.9253427643784786,
+    "retrieval_mrr": 0.7477608276410793,
+    "exact_match": 0.2542857142857143,
+    "micro_f1": 0.5466722478024278,
+    "macro_f1": 0.25566334380345873
+  }
+]

@@ -1,0 +1,314 @@
+Core Item,Level 1 Factors,confidence_json,retrieval_mode
+"""All of the body washes are excellent and they layer very well with their cologne counterparts. However, my skin eats up fragrances unless I moisturize heavy, any chance you'll release scented body lotion to go along with these scents ? Thanks. Also I'm here from Ashton from Gents Scents ",Fragrance,"{""Fragrance"": 0.300385}",hybrid_rerank
+"""Cremo is by far the best!""",Brand Value,"{""Brand Value"": 0.473459}",hybrid_rerank
+"""I use the Nivea's during the spring and summer and Old spice during the fall and winter months... So this begs the question: Why no mention of anything from Old Spice? Have you not tried any of their body wash products or you feel like they're not upto par....?""",Fragrance,"{""Fragrance"": 0.26051}",hybrid_rerank
+"""Nivea and Dove. Both are great on my skin. Not only does it clean good but it proper rehydrates my skin with no irratation plus its the fininsh you get looking in the mirror. Ultra smooth skin. Oh its good on hair as well. I dont use Axe, its consider for kids where im from. Axe is lynx. Good review.""",Cleansing,"{""Cleansing"": 0.205746}",hybrid_rerank
+"""OG, The one thing that would hold me back from this is the chemicals Iâ€™m assuming are in this wash.  (Parabens, etc.) These days Iâ€™m a big Cremo body wash guy.""",Brand Value,"{""Brand Value"": 0.34447}",hybrid_rerank
+"""Should try Old Spice moisturizing body wash with Shea Butter. It lathers well, no residue, makes the skin feel smooth and I'm in love with the scent it's a sweet scent with a slight hint of chocolate imo.""",Fragrance,"{""Fragrance"": 0.30683}",hybrid_rerank
+"""That's bullshit, old spice just like every other wash has a scent tbst lasts for about 20 minutes that's It.""",Fragrance,"{""Fragrance"": 0.468671}",hybrid_rerank
+"16oz Shiso-What a great product, this body wash smells and feels really good. It makes your body feel refreshed and definitely is good on the skin I would highly recommend this body wash TK anyone who wants to feel and smell good! [This review was collected as part of a promotion.]
+
+
+",Fragrance,"{""Fragrance"": 0.466453}",hybrid_rerank
+"A very nice bodywash that doesn't overwhelm-I enjoy the scent and it does not stick to my skin and overwhelm like other body washes. Also a little goes a long way. I was so impressed when I tried the shaving cream that I decided to try the body wash and will continue to use it!!!! After 2 months have not even gone thru half a bottle yet!
+
+",Fragrance,"{""Fragrance"": 0.386741}",hybrid_rerank
+"Absolutely love it. Great scents and good prices to match. Leaves my skin clean and never dry. The scent is very strong at first, but releases pleasantly throughout the day.
+",Fragrance,"{""Fragrance"": 0.411696}",hybrid_rerank
+"Always happy with axe products-Always happy with all axe products. Great value
+",Price,"{""Price"": 0.321751}",hybrid_rerank
+"Amazed!-I've been using cheap men's body washes for a long time and they always seem to dry my skin out. Even when I've tried the so-called moisturizing ones, I end up with the same result... Dry and itchy skin. I thought I'd give the Method Men Body Wash a try, as it claims to not have any of the harsh chemicals as the cheaper body washes. I must say, I am completely sold on this stuff. First off, it smells amazing. A nice subtle scent that isn't overpowering like many of the other big name washes. Secondly it rinses cleanly and doesn't dry my skin out to the point of needing to slather my body in lotion after a shower. The price difference is well worth it.
+
+","Fragrance, Product Safety","{""Fragrance"": 0.281932, ""Product Safety"": 0.27366}",hybrid_rerank
+"Amazing!-I recently seen an ad for the Old Spice shea butter body wash and knew I had to try it. The scent is amazing and makes you want to use it over and over again. After using this product my skin felt moisturized and refreshed. This has definitely become my go to body wash. I canâ€™t think of any other body wash that can compare to the scent or smoothness of this one.
+","Fragrance, Skin Care, Feel / Finish","{""Fragrance"": 0.2618, ""Skin Care"": 0.209993, ""Feel / Finish"": 0.205239}",hybrid_rerank
+"Be a Jack Man-Best stuff to smell like a man and feel smooth and clear skin.
+",Fragrance,"{""Fragrance"": 0.318018}",hybrid_rerank
+"Best bang for your buck.-My husband loves this- smells great and doesn't leave residue.
+
+",Fragrance,"{""Fragrance"": 0.295868}",hybrid_rerank
+"Best body wash for men!-Love this. Makes you look, feel and smell fresh!
+",Fragrance,"{""Fragrance"": 0.323579}",hybrid_rerank
+"Best fragrance ever-Not every store carries Black Chill which is a shame as it is one of the hen finest fragrances I have ever bought. Sophisticated, clean, and masculine. I wish there was a Black Chill cologne.
+
+","Fragrance, Accessibility","{""Fragrance"": 0.315239, ""Accessibility"": 0.285741}",hybrid_rerank
+"BUY IT!!-Iâ€™ve been using this body wash for a longtime! 10/10 recommend!
+",Brand Value,"{""Brand Value"": 0.432355}",hybrid_rerank
+"Charcoal is good mineral for scrub the skin so we can get ride of dead cellular skin. Besides, this product has nice esence and smells so nice, manly. It will help to your skin looks healthy. I would recommend it. 
+",Fragrance,"{""Fragrance"": 0.429541}",hybrid_rerank
+"Clean and Fresh-Best body wash ever used, priced right , does the job of cleaning and does not dry out your skin. No strong odder after use !!
+",Cleansing,"{""Cleansing"": 0.201153}",hybrid_rerank
+"clean skin-my girlfriend said my skin looked a hole lot cleaner!
+","Cleansing, Fragrance","{""Cleansing"": 0.334011, ""Fragrance"": 0.280034}",hybrid_rerank
+"Clearer skin-Nice texture and aroma that seems to help with a little better complexion.
+",Fragrance,"{""Fragrance"": 0.367013}",hybrid_rerank
+"Cremo is hands down the best product I've ever used. Everything works great and smells great from their beard products to their colognes and body wash.
+","Fragrance, Brand Value","{""Fragrance"": 0.413708, ""Brand Value"": 0.375312}",hybrid_rerank
+"Defenitly buy again-This product truly works amazing, it has everything in one and the smell is fantastic, I would defenitly tell people about this as I will buy again in the future
+
+
+
+",Fragrance,"{""Fragrance"": 0.420284}",hybrid_rerank
+"Doesn't dry the skin-Smells good but not overpowering or lingering. Doesn't dry my skin out like all other washes do.
+","Product Safety, Fragrance","{""Product Safety"": 0.354445, ""Fragrance"": 0.327198}",hybrid_rerank
+donâ€™t overdo the hyper-scented,Fragrance,"{""Fragrance"": 0.434482}",hybrid_rerank
+"Easy to use
+I got this to try something different. The amount of lather from a small amount of foam was amazing! It will last longr than a bottle of body wash. I will buy this again next time I need more body wash. [This review was collected as part of a promotion.",Fragrance,"{""Fragrance"": 0.215605}",hybrid_rerank
+"Effectiveness of Body Wash-I have only used it once so far but I have felt refreshed and active all day!
+","Fragrance, Brand Value","{""Fragrance"": 0.319561, ""Brand Value"": 0.292885}",hybrid_rerank
+"False Advertising. This has a fragrance! Advertised as unscented but the ingredients say fragrance-I bought this for my husband. I am sensitive to fragrance being used in our home.
+
+",Companion Approval,"{""Companion Approval"": 0.361767}",hybrid_rerank
+"Feels refreshed all day-Worh the cost
+","Feel / Finish, Fragrance","{""Feel / Finish"": 0.345745, ""Fragrance"": 0.305327}",hybrid_rerank
+"Finally, a soap that doesn't irritate-EMJ is a great product
+",Fragrance,"{""Fragrance"": 0.373596}",hybrid_rerank
+"First heard about them on the radio. Figured Iâ€™d give them a try because dollar shave club just sounded cheesy and Iâ€™m not a fan of any of the â€œbig guysâ€ as far as shaving supplies. Started Harryâ€™s with a trial kit and have been expanding to using their aftershave care and body wash/shampoo/face wash. Havenâ€™t been disappointed in anything. I will continue to keep using Harryâ€™s products! 
+
+Also their logo is adorable. How can you say no to that 
+",Brand Value,"{""Brand Value"": 0.49213}",hybrid_rerank
+"Five Stars-Excellent! Very pleased with quality and smells wonderful. Lathers with ease.
+",Fragrance,"{""Fragrance"": 0.588625}",hybrid_rerank
+"Five Stars-Great smell. Lathers well. Claims to be all natural too.
+",Fragrance,"{""Fragrance"": 0.59029}",hybrid_rerank
+"Good product-Love the scent!
+
+",Fragrance,"{""Fragrance"": 0.562217}",hybrid_rerank
+"Good product-Scent milder than I prefer, but good. Item arrived a day early.
+
+",Fragrance,"{""Fragrance"": 0.557386}",hybrid_rerank
+"Good-I have had positive experiences with Old Spice Body Wash in the past, and this proved to be no different. The Hydro Wash Steel Courage left me feeling clean and smelling great. I have somewhat sensitive skin, and this body wash did not cause any flare ups. I used this body wash each morning in the shower. It lathered well and the bottle was easy to handle in the shower. I felt clean and confident after using this product.","Fragrance, Cleansing","{""Fragrance"": 0.236385, ""Cleansing"": 0.204949}",hybrid_rerank
+"Gorgeous scent and lots of suds - This is good body wash. It smells fantastic and a seven year old boy likes it, so it is appropriate for all ages. It does lroduce plenty of bubbles, but rinses away well. There are no skin irritations evident.
+
+",Fragrance,"{""Fragrance"": 0.490772}",hybrid_rerank
+"Great body wash!!-This body wash is great. It cleanses deeply while it is gentle on the skin. I like the fact that is made without parabens,dyes and sulfates. Also I like the scent of minerals. It smells great. This body wash cleans perfectly and makes my skin smooth and clear.I highly recommend it to everyone. Amazing product!!! [This review was collected as part of a promotion.]
+
+",Fragrance,"{""Fragrance"": 0.266616}",hybrid_rerank
+"Great fresh smell. A Perfect way to start you day right is to walk out the door smelling great and looking clean.
+","Fragrance, Cleansing","{""Fragrance"": 0.424016, ""Cleansing"": 0.36833}",hybrid_rerank
+"Great product and made completely vegan. No cons at all and would suggest this to any guy
+",Fragrance,"{""Fragrance"": 0.320559}",hybrid_rerank
+"Great product, been using for years. - I look good and smell good, canâ€™t keep the ladies away!
+
+",Brand Value,"{""Brand Value"": 0.395618}",hybrid_rerank
+"Great product-Such a refreshing body wash! Love the peppermint and exfoliating grains. Makes you feel awesome after a workout! It is great at hydration and I feel so fresh after using. I am a fan!
+
+
+
+",Feel / Finish,"{""Feel / Finish"": 0.358656}",hybrid_rerank
+"Great scent!-Exceptional scent for a man. Great soap with plenty of foam. Skin feels clean without any resedue.
+","Fragrance, Feel / Finish","{""Fragrance"": 0.234003, ""Feel / Finish"": 0.217898}",hybrid_rerank
+"Great Soap - Tough Top to Pop-For some reason, it took me a while to get the top to pop up. I tried spinning one way and the other, but nothing. I eventually just stood in the shower pulling on the top and it eventually popped up so I could use the pump. WAY more effort than necessary. I like the product, though.
+",Brand Value,"{""Brand Value"": 0.349147}",hybrid_rerank
+"Great wash!-Smells unique and great, lathers excellent with just a quarter size drop. Just with it was around 5 bucks a bottle instead of 8. Pricey.
+
+",Fragrance,"{""Fragrance"": 0.461056}",hybrid_rerank
+"Great!!-Love Old Spice. Great scent.... Will continue to buy....
+
+",Fragrance,"{""Fragrance"": 0.465006}",hybrid_rerank
+"Great-Item as described wish it was a four pack though still great quality
+",Brand Value,"{""Brand Value"": 0.209072}",hybrid_rerank
+"has such a fantastic smell my partner loved his gift well worth the ...-has such a fantastic smell my partner loved his gift well worth the price, would bye again in the future
+",Fragrance,"{""Fragrance"": 0.394733}",hybrid_rerank
+"His favorit-He loves it
+",Fragrance,"{""Fragrance"": 0.311714}",hybrid_rerank
+"Husband likes-Itâ€™s always hard for me to find a natural product that heâ€™ll stick to but he hasnâ€™t complained or asked for anything different after 10 bottles so I think so far so good. When asked which scents to get him he says he likes them all. I however like the Juniper scent.
+
+",Fragrance,"{""Fragrance"": 0.350226}",hybrid_rerank
+"I got this for my boyfriend and he has nothing bad to say about it. It smells really good and leaves him feeling super clean and refreshed. I also love it because the scent is so fresh and not overpowering like axe.
+",Fragrance,"{""Fragrance"": 0.366577}",hybrid_rerank
+"I heard about Harry's on the Dave Glover Show on the radio in St Louis about a year ago. Been shaving with Harry's ever since. A great shave and a good value. Love the scent of the Body Wash too.
+","Fragrance, Brand Value","{""Fragrance"": 0.359381, ""Brand Value"": 0.349231}",hybrid_rerank
+"I liked the scent of the body wash and how easy it was to use with the pump head.  The only thing that would be considered a drawback would be that the foam seemed to dissipate rather quickly.  The only remedy for this was to use a loofah or wash cloth, which is ok i suppose, but kind of annoying.  I would recommend to others, depending on the price.
+",Fragrance,"{""Fragrance"": 0.378534}",hybrid_rerank
+"i love Amazon, please keep up first i want to say-The dove product is a good product. The guys I buy it for, now feel that their skin is glowing and more durable as a man. They love it. I ordered some for Christmas last year. This is a reorder. Thank you for shipping thru Amazon. You guys really get things out to your customers; I too use Dove products.. I don't know why I was ordering from Ebay no More. I love Amazon.
+",Brand Value,"{""Brand Value"": 0.218914}",hybrid_rerank
+"I Love It-For the price, it was incredibly worth it. The smell is great, and for the price, I would definitely buy again. One bottle alone can last a month or two.
+","Price, Fragrance","{""Price"": 0.344178, ""Fragrance"": 0.292454}",hybrid_rerank
+I was on the fence,"Brand Value, Brand Accountability","{""Brand Value"": 0.284519, ""Brand Accountability"": 0.259772}",hybrid_rerank
+"If you get acne easily-Buyers beware:
+For a few months iâ€™ve been getting HORRIBLE acne on my chest and on my face. I didnâ€™t find out why this body wash was the cause of it until I switched brands",Product Safety,"{""Product Safety"": 0.323645}",hybrid_rerank
+"I'll buy again-Great product, and great deal
+",Price,"{""Price"": 0.499936}",hybrid_rerank
+"It's soap you shower with!-I can stay clean and not have to leave the house to get more!
+
+","Fragrance, Cleansing","{""Fragrance"": 0.264483, ""Cleansing"": 0.232304}",hybrid_rerank
+"I've tried the burbon beard oil and love it. I don't have full beard but a mustache and goatee it keep it soft and silk plus helps prevent razor burn. I also recommend the burbon and oak body wash and colonge my lady loves it's scent on me. gonna try the pomade and shave cream next
+",Brand Value,"{""Brand Value"": 0.474477}",hybrid_rerank
+Lea Patterson do you know that Method and Ecover are owned by S C Johnson who routinely test their products on animals?,Brand Accountability,"{""Brand Accountability"": 0.324822}",hybrid_rerank
+"Light scent-Light scent but great lather. Wonâ€™t buy again.
+",Fragrance,"{""Fragrance"": 0.41735}",hybrid_rerank
+"Lives in my gym bag;-I carry this in my gym bag and using it when showering after workouts in lieu of the stuff that the gym stocks in the showers. The scent is pleasant but not too strong. Works up a good lather, and scrubs well. I haven't tried the other scents of the product but I like the citrus scent.
+
+
+",Fragrance,"{""Fragrance"": 0.507266}",hybrid_rerank
+"Love it-I've been using Old Spice body wash and deodorant for years. I've gotten used to it so much, that I'm not interested in trying other brands. When the foam came out, I had to try it. It's amazing! Great smell, so convenient and easy to use. Leaves your skin soft, clean and fresh. I would definitely recommend it. [This review was collected as part of a promotion.]
+
+
+",Fragrance,"{""Fragrance"": 0.228799}",hybrid_rerank
+"Love the new body wash scents-Great scent. Leaves my skin feeling soft and silky after my shower.
+",Fragrance,"{""Fragrance"": 0.337782}",hybrid_rerank
+"Love the smell! My husband does too-I got this to give it a try and I really like it! I love the smell and stays very long! I will buy more
+",Fragrance,"{""Fragrance"": 0.494795}",hybrid_rerank
+"Love the smell-I was a little skeptical getting a fig scented product. However, I was pleasantly surprised. It was extremely refreshing, and the smell lasts all day and night. It's just a light scent, but it made me feel good. It's also a nice thick gel, so you don't have to use that much for your whole body. [This review was collected as part of a promotion.]
+
+
+",Fragrance,"{""Fragrance"": 0.425761}",hybrid_rerank
+"Makes you smell good all day.-I donâ€™t wear cologne and people will constantly comment about how fresh I smell or want to know what I have on.
+",Fragrance,"{""Fragrance"": 0.434666}",hybrid_rerank
+"Man soap-Nice scent
+",Fragrance,"{""Fragrance"": 0.537744}",hybrid_rerank
+"Men's Body wash-My husband used it first time and really liked it. Wanted to know where I got it. We both the clean outdoorsy fragrance.
+
+",Fragrance,"{""Fragrance"": 0.444992}",hybrid_rerank
+"more sanitary than soap - This body wash is far more sanitary than soap. Nothing is worse than going into the shower without knowledge of where someone put the soap bar. With this body wash, everyone can take care of their bodies without infecting anyone else with their skin cells and germs.
+
+Its comfortable. Its smooth. It rinses off easily.
+
+",Fragrance,"{""Fragrance"": 0.359082}",hybrid_rerank
+"Mostly made of water-Nice smell but not very fragrant. Also seems very watery
+",Fragrance,"{""Fragrance"": 0.615784}",hybrid_rerank
+"My brother has used this several times and absolutely loves it. It makes it easy for him when going on trips as he can just take this
+","Companion Approval, Fragrance","{""Companion Approval"": 0.263682, ""Fragrance"": 0.249816}",hybrid_rerank
+"My Date Loved its Scent-This body wash will make you happy. You not only will smell fresh, you will look fresh and handsome. My date loved its scent. I am a life long customer.
+",Fragrance,"{""Fragrance"": 0.416507}",hybrid_rerank
+"My favorite-Love the smell and how it gets me clean
+
+",Fragrance,"{""Fragrance"": 0.35063}",hybrid_rerank
+"My fiance uses this and I absolutely love it. Nothing smells sexy than a clean man. We bought the body wash and bar soap and he uses it every day he says he really loves the lather and the scent. He did wish the bar soap has those little massage beads in it. Harry's Stone Body Wash - 16oz
+","Fragrance, Brand Value","{""Fragrance"": 0.212738, ""Brand Value"": 0.209587}",hybrid_rerank
+"My friend has tried this and has said him and his brother like this scent and brand. They said that it is also moisturising.
+",Fragrance,"{""Fragrance"": 0.588513}",hybrid_rerank
+"My husband has been using this and it smell amazing. He has acne prone skin and has a hard time finding body washes that work with his skin. Its affordable available at drug stores. Gas an amazing scent, recommend to any guy looking for a good body wash.
+",Accessibility,"{""Accessibility"": 0.208568}",hybrid_rerank
+"My husband uses this product and loves it. I love the way it smells he loves he can use it on his body and face
+",Companion Approval,"{""Companion Approval"": 0.36126}",hybrid_rerank
+"My wife loves the scent and it keeps me feeling fresh and clean. I don't think I'll ever buy another brand of body wash
+",Fragrance,"{""Fragrance"": 0.274832}",hybrid_rerank
+"Nice product, smells good, docked a star for false claims to be natural-This is a good body wash product. It smells good and my wife often comments how much she likes it.
+
+I would have given it five stars, but it really rankles me that the manufacturer is trying to pass this product off as ""naturally derived."" The number two ingredient after water is sodium lauryl sulfate (SLS), a surfactant and foaming agent that gives you that nice lathery feeling that tells you you're getting clean. Yes, it can be derived from coconut or palm oil rather than from petroleum, and I guess that's what the manufacturer means.
+
+But it's still sodium lauryl sulfate, for Pete's sake. I'm no rampant environmentalist that is going to tell you SLS will give you cancer. The FDA has tested and approved it. But when folks look for natural ingredients, it's not usually SLS they are seeking. There are plenty of people who will tell SLS is very dangerous. Even mainstream folks recognize it can irritate sensitive skin.
+
+Nice body wash. But don't tell me your SLS product is natural. Please. This is just betting on consumer ignorance.
+",Fragrance,"{""Fragrance"": 0.303687}",hybrid_rerank
+"Nice product.-I always heard a lot of things about axe like it's just too much scent and a little too much of shampooy and you will have to scrub more than usual to rinse but that wasn't really true. I like it. It's not my go to brand but it's not bad at all. I would but more if they would beat Niviea.
+
+",Fragrance,"{""Fragrance"": 0.323053}",hybrid_rerank
+"Nice Scent-We love most of the Old Spice scents and products. My son and my husband both use this product. the clever ads make it even more fun to choose these products. Great price!
+","Brand Value, Companion Approval","{""Brand Value"": 0.294486, ""Companion Approval"": 0.256374}",hybrid_rerank
+"novel concept but doesn't make it great-so got this since its the first foaming body wash (atleast that i know of)... thought of it as a very unique concept to use foaming body wash & hence gave it a try. so the foam is pretty easy to use & dont have to deal with foaming up the gel by hand...however it doesnt seem that much better than regular gel...i guess its a good novelty item but similar other than that... [This review was collected as part of a promotion.]
+
+
+","Fragrance, Product Texture","{""Fragrance"": 0.23628, ""Product Texture"": 0.231423}",hybrid_rerank
+"Odd concept but works fine - For a body wash, this product is fine and the scent is pleasing without lingering on the body. The concept of applying it from a foam canister is different and still seems weird but it works and actually lathers better than the gel formats that I have tried. I donâ€™t believe that this product would go as far as the gel types but I am not sure (this is advertised to last for 30 showers). I am more concerned about the recyclability of the cannister it comes in.
+
+","Fragrance, Brand Value, Product Texture","{""Fragrance"": 0.269302, ""Brand Value"": 0.233409, ""Product Texture"": 0.211871}",hybrid_rerank
+"old spice body wash-this is a great body was. leaves skin feeling soft and smooth [This review was collected as part of a promotion.]
+
+
+",Fragrance,"{""Fragrance"": 0.302659}",hybrid_rerank
+"One of the best!-I've been using Dr. Bronner's for body wash for the better part of 10 years, but am always looking for new options. This stuff smells AMAZING, lathers up great, and doesn't dry me out like other body washes. It also seems to last a lot longer, which is nice on the wallet!
+
+",Fragrance,"{""Fragrance"": 0.276419}",hybrid_rerank
+"Only one that works-I have super sensitive underarms, and I sweat like a fiend. This means life tends to suck for me, and I constantly feel terrible for my girlfriend. All of that was true UNTIL I tried this! I've been using charcoal soap for a while, and it also helped with the stinkers, so I tried this on a whim. I'm SO THANKFUL that it exists! If you're a hyperhidrosis-suffering smelly person, give this a shot!
+
+","Brand Value, Fragrance","{""Brand Value"": 0.273575, ""Fragrance"": 0.233237}",hybrid_rerank
+"Perfect for the gym when you don't want to be carrying around 3 different bottles to the shower. Great scent that matches well with the shampoo, and has no problems washing away sweat, dirt, and BO! (This review was collected as part of a promotion.)
+
+",Fragrance,"{""Fragrance"": 0.343881}",hybrid_rerank
+"Perfect soap!-This body wash is awesome. Scent is nice but not too strong. Very little soap is needed to get a good lather. Like half of most soaps! Plus, you feel clean with no residue but not dry. A great and amazing soap that I've been looking for!
+
+",Fragrance,"{""Fragrance"": 0.265435}",hybrid_rerank
+"really disappointing scent - packing wasnt good either-one of the bottles had a loose top, seems to be the norm. scent smells like cheap hotel stuff you'd get for free. wouldnt recommend.
+",Fragrance,"{""Fragrance"": 0.543408}",hybrid_rerank
+"Really great, strong fragrance, different than regular body washes-I was curious to try a more ""Premium"" body wash than what I typically bought at a store. I found this product and was intrigued so figured i'd give it a try. The thing I noticed most was how ""Thick"" the product is. A lot of body wash is very watery, this product really seems to have a lot to it. With that more concentrated product, comes a really nice cedar/cypress scent and a sense that the product is really coating/cleaning wherever applied. Highly recommend giving it a try, it's definitely a different experience than a typical body wash.
+
+",Fragrance,"{""Fragrance"": 0.281504}",hybrid_rerank
+Rinsing off after a quick,Cleansing,"{""Cleansing"": 0.205862}",hybrid_rerank
+"scent doesnt last-im clean though
+",Fragrance,"{""Fragrance"": 0.517388}",hybrid_rerank
+"Smell nice-I love how clean it leaves my face
+
+","Fragrance, Cleansing","{""Fragrance"": 0.282514, ""Cleansing"": 0.2546}",hybrid_rerank
+"Smells amazing!-This Old Spice Body Wash for Men Moisturize with Shea Butter smells amazing! It also made my skin feel super soft. [This review was collected as part of a promotion.]
+
+",Fragrance,"{""Fragrance"": 0.315751}",hybrid_rerank
+"Smells good. Cleans your ugly face-Dove Men always has a great smell and decent skin treatment abilities.
+",Fragrance,"{""Fragrance"": 0.383594}",hybrid_rerank
+"Smells good-My husband loves to try all sorts of products. We bought this one recently and we both love the scent.
+
+",Companion Approval,"{""Companion Approval"": 0.352276}",hybrid_rerank
+"Smells good-Smells good, smells fresh. Wish they sold bigger bottles?
+",Fragrance,"{""Fragrance"": 0.573328}",hybrid_rerank
+"Smells great!-I got this body wash a couple weeks back , and must say it smells really good. It doesn't take a lot to build up a really nice lather,and it gives you a really nice clean feeling and leaves your skin feeling smooth [This review was collected as part of a promotion.]
+
+
+",Fragrance,"{""Fragrance"": 0.248743}",hybrid_rerank
+"Smells great!-This was one of the best body washes that I have ever used. Smells great, easy to scrub. The scent is long lasting and extremely fresh. I would recommend this to any one that is looking for a great smelling, clean body wash. [This review was collected as part of a promotion.]
+
+",Fragrance,"{""Fragrance"": 0.291285}",hybrid_rerank
+"Smells great, lasts a long time. Doesnâ€™t irritate the skin and uses natural ingredients
+",Fragrance,"{""Fragrance"": 0.414258}",hybrid_rerank
+"Smells like Christmas-My husband loves this body wash and it smells like a fresh cut tree.
+
+","Fragrance, Companion Approval","{""Fragrance"": 0.389058, ""Companion Approval"": 0.333456}",hybrid_rerank
+"Smooth feeling-This is a great body wash ! The scent is very strong which I like and itâ€™s a really good scent . I really like how well it lathers . Iâ€™ve used this Stone body was often and it leaves your skin feeling clean and fresh not to mention soft . Itâ€™s hard for me to find a body wash that doesnâ€™t dry out my skin and since Iâ€™ve been using this one my skin has not been dry and actually feels repaired from previous body washes Iâ€™ve used. Very good body wash I will continue to use this. [This review was collected as part of a promotion.]
+
+","Fragrance, Product Texture","{""Fragrance"": 0.229879, ""Product Texture"": 0.202686}",hybrid_rerank
+"Smooth-I have a problem with dry skin in this product really helps !!
+
+",Fragrance,"{""Fragrance"": 0.17129}",hybrid_rerank
+"Soft & Smooth-The Old Spice Body Wash for Men, Moisterize with Shea Butter, is really amazing. The aroma is sweet and not overpowering. The wash makes your skin feel super soft and smooth. [This review was collected as part of a promotion.]
+
+
+",Fragrance,"{""Fragrance"": 0.369275}",hybrid_rerank
+"Sons favorite scent-Can't buy in store so my son gets a case very hear for Christmas
+","Brand Value, Fragrance","{""Brand Value"": 0.272127, ""Fragrance"": 0.248326}",hybrid_rerank
+"Super smell good product-Way to expensive for this item, but one of the best smelling body washes out there hands down
+Whatever moisture product they use , I recommend the company increase it by 10% for a ultimate moisture level
+",Fragrance,"{""Fragrance"": 0.419409}",hybrid_rerank
+tell me why I started washing my face with old spice body wash like a cishet and my skin is finally clearing up,"Skin Care, Product Safety","{""Skin Care"": 0.232633, ""Product Safety"": 0.20007}",hybrid_rerank
+"Terrible rash-After a couple days use, I broke out in a terrible rash on the trunk of my body. When I stopped using it, it started to clear up after three days. Very painful and itchy. After a couple days use, I broke out in a terrible rash on the trunk of my body. When I stopped using it, it started to clear up after three days. Very painful and itchy. I had to get a prescription of creams to help clear it up.
+",Product Safety,"{""Product Safety"": 0.27019}",hybrid_rerank
+"The best fragrance ever!-I love it!!!! I've been using pure sport for over 15 years and lasting legend immediately made me want to switch. I hope they never discontinue it, and incorporate a full line of products with this scent!
+",Brand Value,"{""Brand Value"": 0.399151}",hybrid_rerank
+"The way you should smell-I consistently get complimented on how I smell and buying in bulk just makes sense. I have sensitive skin so Axe and Old Spice just do nothing for me. THis is nice on my skin and I step out of the shower feeling clean unlike most shower gels. The scent is what has me coming back though. This is the way you should smell!
+",Fragrance,"{""Fragrance"": 0.290819}",hybrid_rerank
+"This body wash is so relaxing so hydrating-This body wash is so relaxing so hydrating when I went in a lake for three hours trying to catch fish after I was done I got up went in the shower and when I put this body wash on A burst of sent came out Was so relaxed please make this in a pump a bottle and a two pack of body wash please make body spray
+
+
+",Fragrance,"{""Fragrance"": 0.424401}",hybrid_rerank
+"This body wash smells great and the lather-level was just right for my husband. It left his skin feeling clean and fresh. However, just a faint smell remained after he washed with it. He prefers having a long-lasting scent so he doesn't have to wear cologne. (This review was collected as part of a promotion.)
+",Fragrance,"{""Fragrance"": 0.323863}",hybrid_rerank
+"This is a great product! Smells amazing and has a long lasting sent. I also feel like this cleans really fell and leaves my skin feeling and looking great.
+","Fragrance, Cleansing","{""Fragrance"": 0.30445, ""Cleansing"": 0.264114}",hybrid_rerank
+"This product is a mans dream come true, 2 in 1.. Made easy, smells great! Very handy, and made me yet another committed user! Try it out guys! [This review was collected as part of a promotion.]
+
+",Fragrance,"{""Fragrance"": 0.481048}",hybrid_rerank
+"This stuff rocks-Harryâ€™s fig has a bright, fruity scent thatâ€™s light and refreshing. This is not your run-of-the-mill body wash. The lather is rich and luxurious and makes my skin feel soft. The best part is that the scent lasts and mingles perfectly with my deodorant and the Cremo solid cologne I use. The icing on the cake is the price.
+
+",Fragrance,"{""Fragrance"": 0.334971}",hybrid_rerank
+"Three Stars-The body wash came clumpy almost like silly putty
+",Fragrance,"{""Fragrance"": 0.316617}",hybrid_rerank
+"Too watered down-Way too watered down. Unusable. Doesn't deserve the Dove name.
+
+",Brand Value,"{""Brand Value"": 0.384947}",hybrid_rerank
+"Tried the Bourbon & Oak this morning, and it's nice body wash guys. (Y) Gets you squeaky clean, lathers up nice, smells great, doesn't dry the heck out of your skin (most body washes dry my skin out bad, not this one.  ) And you don't really need to use all that much to get clean. That's also nice. My rating: 5 out of 5 stars lol",Fragrance,"{""Fragrance"": 0.252561}",hybrid_rerank
+"Very nice smell-I bought a beauty box in December that had samples of men's products - I gave it to my husband. He liked the body wash and I love the smell (shiso)! It is a nice ""manly"" smell, more like a cologne, but not like those smelly body washes aimed for teens. This smells nice. I guess it cleans well too, otherwise I would have heard complaints. I don't notice the scent on him after the shower, so it is not overpowering and doesn't stay with him all day (sometimes that's annoying). I would recommend for ages teen and up.
+
+",Fragrance,"{""Fragrance"": 0.357966}",hybrid_rerank
+"What's that smell honey?-That's usually the line my wife utters when I drop an absolute wet hammer on my old white best friend. This time, however, it's different. I would add a photo of what I look like after I take a shower but I'm trying NOT to impregnate the Eastern Seaboard. If you want to revitalize your marriage, increase your sex drive beyond definition and become the man your dad always says you're not then this product isn't for you.
+
+",Fragrance,"{""Fragrance"": 0.342232}",hybrid_rerank
+"WOmanLY-Smells like a womans body wash. Way too fruity. My wife hates it.
+
+",Fragrance,"{""Fragrance"": 0.414902}",hybrid_rerank
+"Wonderful stuff, but what's with this price??????-Great scent (think 4711 or classic cologne), wonderful lather, leaves skin soft), but is this price for a 3-pack????? Single bottles are $8.99 from the manufacturer and $9.99 at CVS/Rite-Aid.
+
+",Price,"{""Price"": 0.357143}",hybrid_rerank
+"Works better than advertised.-This product works well. Skin is softer, clearer.
+",Brand Accountability,"{""Brand Accountability"": 0.264539}",hybrid_rerank
+"Works great-I like it no testosterone/endocrine damaging ingredients
+",Product Safety,"{""Product Safety"": 0.28469}",hybrid_rerank
